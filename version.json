@@ -1,13 +1,14 @@
 {
-  "version": "1.0.1",
-  "build": 11,
+  "version": "1.0.2",
+  "build": 12,
   "minOS": "14.0",
   "releasedAt": "2026-11-30",
   "notes": [
-    "修复股指期权（IO/MO/HO）与商品期权缺少看跌 Put 报价、到期合约月及郑商所参数问题",
-    "全面打通股指与商品期权点击/双击查看实时分时与多周期 K 线（支持一键加自选）",
-    "升级 DMG 安装包可视化引导界面与「首次打开必看.pdf」图文放行教程"
+    "全面重构「键盘精灵」与搜索：支持中文拼音实时检索、快速盲敲不丢字、消除旧结果残留与冷门美股刷屏",
+    "修复弹窗与子面板内输入文字被全局键盘精灵误拦截的问题",
+    "龙虎榜「三阵营席位口径配置」升级为 100+ 持牌期货公司名录搜索点选，精准区分中信/中信建投等易混席位",
+    "优化状态栏插件「置顶」联动：点击置顶同步固定系统顶栏并排至插件与终端列表最前"
   ],
-  "dmgURL": "https://github.com/liuyingpeng1998/peek-releases/releases/download/v1.0.1/Peek-v1.0.1-macOS.dmg",
-  "sha256": "73ee180690e5a608de4d80c44d8e303d93cfd013fded3a84102e6cfea32685dd"
+  "dmgURL": "https://github.com/liuyingpeng1998/peek-releases/releases/download/v1.0.2/Peek-v1.0.2-macOS.dmg",
+  "sha256": "feb150212aad06582dc2a9f79b7e11e4276a9929f6e08d39ae109edc1c13037e"
 }
