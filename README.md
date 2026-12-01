@@ -2,7 +2,7 @@
 
 Peek macOS 多市场行情研究与监控终端（通用二进制版，支持 Apple Silicon & Intel）官方安装包与自动更新清单仓库。
 
-- **当前版本**: `v1.0.2`
+- **当前版本**: `v1.0.3`
 - **最新安装包下载**: [GitHub Releases](https://github.com/liuyingpeng1998/peek-releases/releases/latest)
 - **更新清单**: `version.json`
 
