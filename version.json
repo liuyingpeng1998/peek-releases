@@ -1,14 +1,15 @@
 {
-  "version": "1.2.2",
-  "build": 17,
+  "version": "1.2.3",
+  "build": 18,
   "minOS": "14.0",
-  "releasedAt": "2026-12-06",
+  "releasedAt": "2026-12-20",
   "notes": [
-    "应用内自动更新引擎重写：改用系统原生 URLSessionDownloadTask 落盘下载 + 后台线程 SHA-256 校验，彻底解决下载超时问题",
-    "原生 macOS 设置页改版：支持 ⌘, 快捷键呼出左边栏 + 右侧分组卡片设置，整合外观、快捷键、信号检测、数据备份与精简关于页",
-    "板块热力补全 14 个国内活跃期货品种，自选顶栏与 K 线工具栏像素级对齐，默认启动前台弹出主终端窗口",
-    "欢迎页升级为三大核心投研能力展示并对齐双卡宽度，统一隐藏 Build 号仅展示简洁版本号"
+    "新增全局偷瞄热键（默认 ⌥+Space）：在任意软件中一键呼出毛玻璃悬浮看图窗，支持拼音检索、多周期与期货合约切换，⌘↵ 直达主终端，Esc 隐身归位",
+    "新增「盘前风控」双维红灯与以损定仓计算器：读取合约乘数、保证金率与 ATR20 折算手数，并联动个人历史胜率与 48h 事件窗口审计",
+    "新增宏观「事件·价格联动 & AI-JSON Studio」与「A 股行业强弱雷达」：支持 K 线事件叠加、美联储鹰鸽指数、龙头锚定/否决/接力扫描与杂志风 PNG 简报导出",
+    "期权链扩容至全市场 79 品种（含商品板块筛选与拼音检索），支持精确到期月过滤与昨结/昨收反推昨日微笑及 ATM IV",
+    "新增终端 5 档字号缩放（⌘+/⌘-/⌘0，支持全终端或按模块生效）、更新说明弹窗，并完善 .peekbackup 对自建事件与雷达缓存的覆盖"
   ],
-  "dmgURL": "https://github.com/liuyingpeng1998/peek-releases/releases/download/v1.2.2/Peek-v1.2.2-macOS.dmg",
-  "sha256": "82fc3ecfb27419b9a9777ea33ed8fc60c350110268f5206f8fb83610135a002c"
+  "dmgURL": "https://github.com/liuyingpeng1998/peek-releases/releases/download/v1.2.3/Peek-v1.2.3-macOS.dmg",
+  "sha256": "7d3fb659d3ce9e1445cb56a1e6c04c0feafd6b001c335b33b197ad7562b51af2"
 }
